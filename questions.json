@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q01",
+    "question": "Which three reliability layers are separated for high-constraint RAG systems in engineering standards?",
+    "gold_docs": ["doc_01"],
+    "gold_facts": ["evidence availability", "answer correctness", "provenance integrity"]
+  },
+  {
+    "id": "q02",
+    "question": "How many queries does the Interrogation Attack use to achieve successful membership inference on a RAG datastore?",
+    "gold_docs": ["doc_03"],
+    "gold_facts": ["Interrogation Attack", "just 30 queries", "membership inference technique"]
+  },
+  {
+    "id": "q03",
+    "question": "Which descriptive dataset of surahs is used to study RAG in Quranic studies?",
+    "gold_docs": ["doc_06"],
+    "gold_facts": ["quranic studies", "114 surahs", "context relevance"]
+  },
+  {
+    "id": "q04",
+    "question": "What model architecture powers GFM-RAG to reason over graph structure?",
+    "gold_docs": ["doc_07"],
+    "gold_facts": ["graph foundation model", "graph neural network", "unseen datasets"]
+  },
+  {
+    "id": "q05",
+    "question": "How does the multi-agent RAG system handle diverse data sources instead of a single-agent architecture?",
+    "gold_docs": ["doc_08"],
+    "gold_facts": ["multi-agent RAG system", "Specialized agents", "diverse data sources"]
+  },
+  {
+    "id": "q06",
+    "question": "Which framework was used to evaluate chunking strategies on academic theses?",
+    "gold_docs": ["doc_12"],
+    "gold_facts": ["cluster-based semantic chunking", "academic theses", "RAGAs framework"]
+  },
+  {
+    "id": "q07",
+    "question": "How does VISA show exact supporting regions in retrieved document screenshots?",
+    "gold_docs": ["doc_16"],
+    "gold_facts": ["Visual Source Attribution", "bounding boxes", "document screenshots"]
+  },
+  {
+    "id": "q08",
+    "question": "What trade-off occurs between smaller chunks and larger chunks in RAG?",
+    "gold_docs": ["doc_19"],
+    "gold_facts": ["precise retrieval", "less information", "additional noise"]
+  },
+  {
+    "id": "q09",
+    "question": "What problem in traditional MOOC course recommender systems is RAMO designed to overcome?",
+    "gold_docs": ["doc_23"],
+    "gold_facts": ["cold start problem", "course recommender systems", "conversational interface"]
+  },
+  {
+    "id": "q10",
+    "question": "What kind of evaluation framework is Ragas for RAG pipelines?",
+    "gold_docs": ["doc_24"],
+    "gold_facts": ["reference-free evaluation", "retrieval augmented generation", "ground truth human annotations"]
+  },
+  {
+    "id": "q11",
+    "question": "What framework is introduced to evaluate how RAG systems handle unanswerable queries?",
+    "gold_docs": ["doc_29"],
+    "gold_facts": ["UAEval4RAG", "unanswerable queries", "six unanswerable categories"]
+  },
+  {
+    "id": "q12",
+    "question": "What output quality is improved when applying RAG to an enterprise workflow generator?",
+    "gold_docs": ["doc_32"],
+    "gold_facts": ["reduces hallucinations", "structured output", "out-of-domain settings"]
+  },
+  {
+    "id": "q13",
+    "question": "How do GFM-RAG and TagRAG approach graph-based retrieval for RAG?",
+    "gold_docs": ["doc_07", "doc_21"],
+    "gold_facts": ["graph structure", "graph foundation model", "hierarchical knowledge graph", "domain tag chains"]
+  },
+  {
+    "id": "q14",
+    "question": "What do the chunking studies in doc_12 and doc_19 examine regarding document segmentation in RAG?",
+    "gold_docs": ["doc_12", "doc_19"],
+    "gold_facts": ["chunking strategies", "retrieval and answer quality", "chunk size", "retrieval effectiveness"]
+  },
+  {
+    "id": "q15",
+    "question": "How do doc_16 and doc_26 address multimodal or visual aspects of RAG?",
+    "gold_docs": ["doc_16", "doc_26"],
+    "gold_facts": ["Visual Source Attribution", "document screenshots", "multimodal sources", "CiteF1"]
+  },
+  {
+    "id": "q16",
+    "question": "How do doc_24 and doc_29 evaluate RAG systems beyond standard answerable benchmarks?",
+    "gold_docs": ["doc_24", "doc_29"],
+    "gold_facts": ["reference-free evaluation", "faithful way", "unanswerable queries", "UAEval4RAG"]
+  },
+  {
+    "id": "q17",
+    "question": "How do doc_31 and doc_35 address hallucinations in RAG?",
+    "gold_docs": ["doc_31", "doc_35"],
+    "gold_facts": ["mitigate hallucination", "multi-source retrieval-augmented generation", "hallucination detection", "Evidence-Aligned Entity Verification"]
+  },
+  {
+    "id": "q18",
+    "question": "Which GPU model did the authors use to run their experiments?",
+    "gold_docs": [],
+    "gold_facts": []
+  },
+  {
+    "id": "q19",
+    "question": "How many hours of GPU training were required to train the models?",
+    "gold_docs": [],
+    "gold_facts": []
+  },
+  {
+    "id": "q20",
+    "question": "What is the exact API rate limit of the retrieval database used in the experiments?",
+    "gold_docs": [],
+    "gold_facts": []
+  }
+]

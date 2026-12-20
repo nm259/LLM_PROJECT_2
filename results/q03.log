@@ -1,0 +1,60 @@
+Question q03: Which descriptive dataset of surahs is used to study RAG in Quranic studies?
+Gold docs: ['doc_06']
+Gold facts: ['quranic studies', '114 surahs', 'context relevance']
+Budget before run: requests today: 65/90, tokens today: 40,300/180,000
+
+=== CONDITION A: no retrieval ===
+I’m not aware of a specifically named “descriptive dataset of surahs” that is commonly cited for Retrieval‑Augmented Generation (RAG) work in Quranic studies. Researchers who experiment with RAG on the Qur’an often build their own collections that include the text of each surah together with metadata such as the surah name, number, number of verses, thematic summaries, and sometimes tafsir (exegesis) excerpts. These ad‑hoc corpora are sometimes referred to simply as a “surah metadata dataset” or “Qur’an surah description dataset,” but there isn’t a single, widely recognized public dataset with a formal name that I know of.
+
+If you are looking for publicly available resources that can be used to construct such a dataset, you might start with:
+
+- **The Quranic Arabic Corpus** – provides verse‑level text, morphological tags, and structural information (surah/verse numbers, etc.).
+- **Qur’an (English) translations and tafsīr collections** – many open‑source translations (e.g., Saheeh International) and tafsir databases (e.g., al‑Tafsir.com) can be combined with the basic surah metadata.
+- **Wikipedia’s “List of Surahs of the Qur’an”** – contains brief thematic descriptions and other attributes that can be scraped for a descriptive layer.
+
+By merging these sources you can create a descriptive dataset of surahs suitable for RAG experiments. If a more specific, named dataset exists that you had in mind, I don’t have knowledge of it.
+[tool calls] 0   [tokens] input=124 output=570
+
+=== CONDITION B: single agent ===
+  [pacing] waiting 9s
+  [pacing] waiting 12s
+  [pacing] waiting 12s
+  [pacing] waiting 11s
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+STOPPED: litellm.BadRequestError: GroqException - Tool choice is required, but model did not call a tool
+[tool calls] 3   [tokens] input=1,937 output=229
+
+=== CONDITION C: manager + researcher + verifier ===
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 12s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+The corpus does not contain the answer.
+[tool calls] 18   [tokens] input=12,838 output=2,159
+
+Trace saved to C:\Users\PMLS\Desktop\rag_agent_project\results\trace_q03.md
+TOTAL tokens: A=694  B=2,166  C=14,997
+Budget: requests today: 89/90, tokens today: 58,157/180,000
+

@@ -1,0 +1,36 @@
+Question q02: How many queries does the Interrogation Attack use to achieve successful membership inference on a RAG datastore?
+Gold docs: ['doc_03']
+Gold facts: ['Interrogation Attack', 'just 30 queries', 'membership inference technique']
+Budget before run: requests today: 20/90, tokens today: 12,631/180,000
+
+=== CONDITION A: no retrieval ===
+I’m not sure of the exact number of queries the Interrogation Attack requires to achieve successful membership inference on a RAG datastore.
+[tool calls] 0   [tokens] input=128 output=306
+
+=== CONDITION B: single agent ===
+  [pacing] waiting 10s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 12s
+  [pacing] waiting 12s
+The Interrogation Attack achieves successful membership inference on a RAG datastore using just 30 queries (doc_03).
+[tool calls] 3   [tokens] input=4,130 output=457
+
+=== CONDITION C: manager + researcher + verifier ===
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 12s
+  [pacing] waiting 12s
+  [pacing] waiting 11s
+  [pacing] waiting 12s
+  [pacing] waiting 12s
+The Interrogation Attack uses only 30 queries to achieve successful membership inference on a RAG datastore (doc_03).
+[tool calls] 8   [tokens] input=5,725 output=833
+
+Trace saved to C:\Users\PMLS\Desktop\rag_agent_project\results\trace_q02.md
+TOTAL tokens: A=434  B=4,587  C=6,558
+Budget: requests today: 36/90, tokens today: 24,210/180,000
+

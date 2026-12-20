@@ -1,0 +1,52 @@
+Question q06: Which framework was used to evaluate chunking strategies on academic theses?
+Gold docs: ['doc_12']
+Gold facts: ['cluster-based semantic chunking', 'academic theses', 'RAGAs framework']
+Budget before run: requests today: 3/90, tokens today: 1,722/180,000
+
+=== CONDITION A: no retrieval ===
+I’m not aware of a specific, widely‑cited framework that has been identified as the standard for evaluating chunking strategies on academic theses. In practice, researchers often build custom evaluation pipelines or adapt general‑purpose retrieval/LLM tooling—such as LangChain, LlamaIndex (formerly GPT Index), or Haystack—to experiment with different chunking methods (e.g., fixed‑size windows, semantic‑based splits, hierarchical chunking) and then assess performance using metrics like retrieval accuracy, answer quality, or downstream task scores.
+
+If you have a particular paper or study in mind, it might have introduced its own bespoke framework or used one of those existing toolkits, but there isn’t a single, universally recognized framework dedicated solely to this task that I’m aware of.
+[tool calls] 0   [tokens] input=120 output=398
+
+=== CONDITION B: single agent ===
+  [pacing] waiting 9s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+STOPPED: litellm.BadRequestError: GroqException - Tool choice is required, but model did not call a tool
+[tool calls] 3   [tokens] input=1,639 output=285
+
+=== CONDITION C: manager + researcher + verifier ===
+  [pacing] waiting 11s
+  [pacing] waiting 12s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+  [recovery] model called a closed tool; asking it to continue
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+  [pacing] waiting 11s
+The evaluation of chunking strategies on academic theses was performed using the Retrieval‑Augmented Generation Assessment System (RAGAS) framework (doc_18).
+[tool calls] 9   [tokens] input=7,038 output=1,429
+
+Trace saved to C:\Users\PMLS\Desktop\rag_agent_project\results\trace_q06.md
+TOTAL tokens: A=518  B=1,924  C=8,467
+Budget: requests today: 20/90, tokens today: 12,631/180,000
+

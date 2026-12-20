@@ -1,0 +1,5 @@
+smolagents[litellm]
+rank-bm25
+pandas
+matplotlib
+python-dotenv
